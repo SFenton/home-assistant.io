@@ -35,6 +35,11 @@ panel_custom:
 Store your custom panels in `<config>/www` to make them available in the frontend at the path `/local`.
 {% endtip %}
 
+When a custom panel has a `sidebar_title` and is shown in the sidebar, it is available in the default dashboard selectors:
+
+- To select it as your personal default, go to {% my profile title="**User profile**" %}. On the **General** tab, next to **Dashboard**, select the custom panel.
+- To set it as the default for all users, go to {% my lovelace_dashboards title="**Settings** > **Dashboards**" %}. Administrator-only custom panels cannot be set as the default for all users.
+
 {% configuration %}
 name:
   description: Name of the web integration that renders your panel.
